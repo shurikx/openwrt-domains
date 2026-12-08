@@ -221,6 +221,7 @@ nftset=/youtu.be/4#inet#fw4#vps_wg
 nftset=/youtube-nocookie.com/4#inet#fw4#vps_wg
 nftset=/wide-youtube.l.google.com/4#inet#fw4#vps_wg
 nftset=/ytimg.l.google.com/4#inet#fw4#vps_wg
+nftset=/youtube.googleapis.com/4#inet#fw4#vps_wg
 nftset=/youtubei.googleapis.com/4#inet#fw4#vps_wg
 nftset=/youtubeembeddedplayer.googleapis.com/4#inet#fw4#vps_wg
 nftset=/youtube-ui.l.google.com/4#inet#fw4#vps_wg
@@ -229,6 +230,7 @@ nftset=/jnn-pa.googleapis.com/4#inet#fw4#vps_wg
 nftset=/yt3.googleusercontent.com/4#inet#fw4#vps_wg
 nftset=/revanced.app/4#inet#fw4#vps_wg
 nftset=/returnyoutubedislikeapi.com/4#inet#fw4#vps_wg
+nftset=/sponsor.ajay.app/4#inet#fw4#vps_wg
 #####GPT#####
 nftset=/chatgpt.com/4#inet#fw4#srv_eu
 nftset=/oaistatic.com/4#inet#fw4#srv_eu
