@@ -174,7 +174,10 @@ nftset=/taskassist-pa.googleapis.com/4#inet#fw4#vps_wg
 nftset=/appsgrowthpromo-pa.googleapis.com/4#inet#fw4#vps_wg
 nftset=/android.apis.google.com/4#inet#fw4#vps_wg
 nftset=/firebaseinstallations.googleapis.com/4#inet#fw4#vps_wg
+nftset=/firebaselogging.googleapis.com,/4#inet#fw4#vps_wg
 nftset=/peoplestack-pa.googleapis.com/4#inet#fw4#vps_wg
+nftset=/securitydomain-pa.googleapis.com/4#inet#fw4#vps_wg
+nftset=/clients3.google.com/4#inet#fw4#vps_wg
 #####TV#####
 nftset=/embeddedassistant.googleapis.com/4#inet#fw4#srv_eu
 nftset=/zerostateproxy-pa.googleapis.com/4#inet#fw4#srv_eu
@@ -421,3 +424,6 @@ nftset=/itdog.info/4#inet#fw4#srv_eu
 nftset=/simplix.info/4#inet#fw4#srv_eu
 #####
 nftset=/aqicn.org/4#inet#fw4#srv_eu
+#####bank#####
+nftset=/privatbank.ua/4#inet#fw4#srv_eu
+nftset=/privat24.ua/4#inet#fw4#srv_eu
